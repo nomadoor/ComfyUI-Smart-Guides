@@ -3,6 +3,11 @@
 [![English](https://img.shields.io/badge/lang-English-blue)](README.md)
 [![日本語](https://img.shields.io/badge/lang-%E6%97%A5%E6%9C%AC%E8%AA%9E-red)](README_ja.md)
 
+> [!IMPORTANT]
+> Almost the same features are now built into ComfyUI, starting with frontend 1.61.13 ([Comfy-Org/ComfyUI_frontend#23762](https://github.com/Comfy-Org/ComfyUI_frontend/pull/23762)). Many thanks to everyone who brought it into core.
+>
+> If your ComfyUI comes with that frontend version or later, you don't need to install this extension. If you already have it, it takes priority over the built-in one, so there's no rush to remove it. I probably won't maintain it from here on, so please uninstall it when you get a chance.
+
 An extension for laying out nodes neatly on the ComfyUI canvas. Works with both the classic renderer and Nodes 2.0.
 
 ## Installation

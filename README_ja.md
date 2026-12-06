@@ -3,6 +3,11 @@
 [![English](https://img.shields.io/badge/lang-English-blue)](README.md)
 [![日本語](https://img.shields.io/badge/lang-%E6%97%A5%E6%9C%AC%E8%AA%9E-red)](README_ja.md)
 
+> [!IMPORTANT]
+> この拡張とほぼ同じ機能が、ComfyUI の frontend 1.61.13 から本体に入りました（[Comfy-Org/ComfyUI_frontend#23762](https://github.com/Comfy-Org/ComfyUI_frontend/pull/23762)）。取り込んでくださった皆さん、ありがとうございます。
+>
+> その版以降の ComfyUI を使っているなら、この拡張を新しく入れる必要はありません。すでに入っている場合はこの拡張の動きが優先されるので、急いで外さなくても大丈夫です。ただ、今後はおそらく手を入れないので、気づいたときにアンインストールしてください。
+
 ComfyUI のキャンバスで、ノードをきれいに並べるための拡張です。旧来の表示と Nodes 2.0 の両方で使えます。
 
 ## インストール
